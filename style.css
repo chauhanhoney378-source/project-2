@@ -1,0 +1,330 @@
+/* ==============================
+   VINTAGE BOOKLIST
+   ============================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+
+    font-family: Georgia, "Times New Roman", serif;
+
+    color: #3b281c;
+
+    /* SAME BACKGROUND IMAGE */
+    background:
+        linear-gradient(
+            rgba(35, 24, 16, 0.72),
+            rgba(35, 24, 16, 0.78)
+        ),
+        url("https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=2000&q=80");
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+
+    padding: 45px 20px;
+}
+
+
+/* ==============================
+   HEADER
+   ============================== */
+
+.header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.header span {
+    display: inline-block;
+
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 44px;
+    font-weight: bold;
+
+    color: #f2dfb8;
+
+    text-transform: capitalize;
+    letter-spacing: 3px;
+
+    text-shadow: 2px 2px 3px #21150e;
+
+    padding: 12px 30px;
+
+    border-top: 2px solid #c6a15b;
+    border-bottom: 2px solid #c6a15b;
+}
+
+
+/* ==============================
+   FORM
+   ============================== */
+
+#booknames {
+    width: min(650px, 95%);
+    margin: 0 auto 40px;
+
+    padding: 32px;
+
+    background: #e8d6ad;
+
+    border: 1px solid #8b6a3e;
+    border-radius: 25px;
+
+    box-shadow:
+        0 8px 20px rgba(0, 0, 0, 0.45),
+        inset 0 0 25px rgba(100, 70, 30, 0.12);
+}
+
+
+/* Decorative inner border */
+
+#booknames::before {
+    content: "";
+    display: block;
+
+    border-top: 1px solid #a88955;
+
+    margin-bottom: 25px;
+}
+
+
+/* ==============================
+   INPUT DETAILS
+   ============================== */
+
+.bookdetails {
+    margin-bottom: 20px;
+}
+
+.bookdetails label {
+    display: block;
+
+    margin-bottom: 7px;
+
+    font-size: 17px;
+    font-weight: bold;
+
+    text-transform: capitalize;
+
+    color: #4d3020;
+}
+
+.bookdetails input {
+    width: 100%;
+
+    padding: 13px 14px;
+
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 16px;
+
+    color: #382519;
+
+    background: #f5e9cc;
+
+    border: 1px solid #9a7950;
+    border-radius: 2px;
+
+    outline: none;
+
+    box-shadow:
+        inset 0 2px 5px rgba(70, 45, 20, 0.12);
+
+    transition: 0.2s ease;
+}
+
+.bookdetails input:focus {
+    background: #fff6df;
+
+    border-color: #6f4429;
+
+    box-shadow:
+        inset 0 2px 5px rgba(70, 45, 20, 0.15),
+        0 0 0 2px rgba(111, 68, 41, 0.12);
+}
+
+
+/* ==============================
+   ADD BOOK BUTTON
+   ============================== */
+
+#add {
+    width: 100%;
+
+    padding: 13px;
+
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 17px;
+    font-weight: bold;
+
+    text-transform: uppercase;
+    letter-spacing: 1px;
+
+    color: #f8ebce;
+
+    background: #653c29;
+
+    border: 1px solid #422619;
+    border-radius: 3px;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 4px 8px rgba(0, 0, 0, 0.25);
+
+    transition: 0.2s ease;
+}
+
+#add:hover {
+    background: #7b4a31;
+
+    transform: translateY(-1px);
+
+    box-shadow:
+        0 5px 10px rgba(0, 0, 0, 0.3);
+}
+
+#add:active {
+    transform: translateY(1px);
+}
+
+
+/* ==============================
+   TABLE
+   ============================== */
+
+table {
+    width: min(1000px, 95%);
+
+    margin: auto;
+
+    border-collapse: collapse;
+
+    background: #ead8af;
+
+    border: 2px solid #73502f;
+
+    box-shadow:
+        0 10px 25px rgba(0, 0, 0, 0.45);
+}
+
+
+/* ==============================
+   TABLE HEADER
+   ============================== */
+
+table th {
+    padding: 16px 14px;
+
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 16px;
+
+    color: #f4e3be;
+
+    background: #583522;
+
+    border: 1px solid #3f271a;
+
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+
+/* ==============================
+   TABLE CELLS
+   ============================== */
+
+table td {
+    padding: 14px;
+
+    text-align: center;
+
+    font-size: 16px;
+
+    color: #40291c;
+
+    border: 1px solid #b39768;
+}
+
+
+/* Alternating paper rows */
+
+table tbody tr:nth-child(even) {
+    background: #dfc99a;
+}
+
+table tbody tr:nth-child(odd) {
+    background: #eddcb7;
+}
+
+
+/* ==============================
+   TABLE HOVER
+   ============================== */
+
+table tbody tr {
+    transition: 0.2s ease;
+}
+
+table tbody tr:hover {
+    background: #d2b77e;
+}
+
+
+/* ==============================
+   RESPONSIVE
+   ============================== */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 25px 10px;
+    }
+
+    .header span {
+        font-size: 30px;
+        padding: 10px 18px;
+    }
+
+    #booknames {
+        padding: 22px;
+    }
+
+    table {
+        font-size: 13px;
+    }
+
+    table th,
+    table td {
+        padding: 10px 6px;
+    }
+}
+
+
+.delete{
+    width: 70px;
+    height: 25px;
+    background-color: #422619;
+    color: #dfc99a;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 17px;
+    transition: 0.2s ease;
+    cursor: pointer;
+}
+.delete:hover {
+    background: #7b4a31;
+
+    transform: translateY(-1px);
+
+    box-shadow:
+        0 5px 10px rgba(0, 0, 0, 0.3);
+}
+
+.delete:active {
+    transform: translateY(1px);
+}

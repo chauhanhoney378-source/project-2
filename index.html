@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>book list</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="header"><span>my booklist</span></div>
+
+    <form id="booknames">
+        <div class="bookdetails">
+            <label for="tittle">tittle</label>
+            <input type="text" id="tittle" required>
+        </div>
+        <div class="bookdetails">
+            <label for="author">author</label>
+            <input type="text" id="author" required>
+        </div>
+        <div class="bookdetails">
+            <label for="isbn">isbn</label>
+            <input type="text" id="isbn" required>
+        </div>
+        <button id="add">add book</button>
+    </form>
+
+    <table>
+        <th>tittle</th>
+        <th>author</th>
+        <th>isbn</th>
+        <th>bookmark</th>
+        <th>delete</th>
+        <tbody id="booklist"></tbody>
+    </table>
+
+
+
+
+
+
+
+
+
+
+
+
+    <script src="script.js"></script>
+</body>
+</html>
