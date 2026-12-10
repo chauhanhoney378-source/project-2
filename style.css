@@ -328,3 +328,42 @@ table tbody tr:hover {
 .delete:active {
     transform: translateY(1px);
 }
+
+:root {
+  color-scheme: light;
+  --bg: #f5f1e8;
+  --surface: #fffdf8;
+  --text: #29251f;
+  --muted: #817566;
+  --accent: #a4774e;
+  --border: #e5ded2;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #171a1d;
+  --surface: #22272b;
+  --text: #f3eee5;
+  --muted: #aaa49a;
+  --accent: #d0a16c;
+  --border: #393e42;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: Georgia, serif;
+  transition: background .2s, color .2s;
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 16px;
+}
+
+button {
+  cursor: pointer;
+  border-radius: 8px;
+}

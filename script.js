@@ -61,3 +61,19 @@ function savetolocal(books) {
   savedbook.push(books);
   localStorage.setItem("books", JSON.stringify(savedbook));
 }
+
+
+const savedTheme = localStorage.getItem("booklist-theme") || "light";
+
+document.documentElement.dataset.theme = savedTheme;
+
+function toggleTheme() {
+  const current =
+    document.documentElement.dataset.theme;
+
+  const next = current === "light" ? "dark" : "light";
+
+  document.documentElement.dataset.theme = next;
+  localStorage.setItem("booklist-theme", next);
+}
+
